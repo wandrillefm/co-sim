@@ -1,0 +1,28 @@
+# Cosim
+
+> eSIM de voyage comparées par pays et par durée chez Airalo, Holafly et Saily, avec guides pour choisir, installer et dépanner.
+
+Site en français : https://www.co-sim.fr/ — prix indicatifs datés sur chaque page, aucun lien affilié pour le moment.
+
+- [eSIM voyage : comparateur de prix par pays](https://www.co-sim.fr/): eSIM de voyage comparées par pays et par durée chez Airalo, Holafly et Saily, avec des guides pour choisir, installer et dépanner.
+- [eSIM voyage : comparer les prix par pays](https://www.co-sim.fr/esim/): eSIM de voyage pour le Japon, les États-Unis, la Thaïlande, le Maroc, la Turquie et Bali : prix comparés par vendeur et par durée.
+- [eSIM Japon : comparer forfaits et prix](https://www.co-sim.fr/esim/japon/): eSIM Japon : les prix d’Airalo, Holafly et Saily comparés pour une semaine, deux semaines ou un mois, et le forfait qui vous suffit.
+- [eSIM États-Unis : comparer forfaits et prix](https://www.co-sim.fr/esim/etats-unis/): eSIM États-Unis : Airalo, Holafly et Saily comparés selon la durée, pour New York, la Californie ou un road trip.
+- [eSIM Thaïlande : comparer forfaits et prix](https://www.co-sim.fr/esim/thailande/): eSIM Thaïlande : prix d’Airalo, Holafly et Saily comparés selon la durée, pour Bangkok, Chiang Mai et les îles.
+- [eSIM Maroc : comparer forfaits et prix](https://www.co-sim.fr/esim/maroc/): eSIM Maroc : les prix comparés selon la durée du séjour. Le Maroc est hors UE, évitez les frais d’itinérance.
+- [eSIM Turquie : prix et installation avant départ](https://www.co-sim.fr/esim/turquie/): eSIM Turquie : prix comparés selon la durée. Des sites d’eSIM sont bloqués sur place, installez la vôtre avant de partir.
+- [eSIM Bali et Indonésie : comparer les prix](https://www.co-sim.fr/esim/bali/): eSIM Bali : prix d’Airalo, Holafly et Saily comparés selon la durée, avec une couverture dans toute l’Indonésie.
+- [Comparer les prix : eSIM par pays](https://www.co-sim.fr/comparer/): Tous les prix sur une page : eSIM par pays. Le moins cher de chaque liste, la date du relevé et le lien pour comparer les offres.
+- [Articles : eSIM et internet à l’étranger](https://www.co-sim.fr/guides/): 11 articles pratiques qui répondent à une question précise avant le départ, avec les règles, les prix et les réglages utiles.
+- [eSIM : comment ça marche ? Le guide simple](https://www.co-sim.fr/guides/esim-comment-ca-marche/): Qu’est-ce qu’une eSIM, votre téléphone est-il compatible et que devient votre numéro ? Les réponses en trois minutes.
+- [Installer une eSIM sur iPhone et Android](https://www.co-sim.fr/guides/installer-esim/): Installer une eSIM de voyage en cinq minutes sur iPhone ou Android : les étapes, le bon moment et les réglages à ne pas oublier.
+- [Combien de Go pour un voyage à l’étranger ?](https://www.co-sim.fr/guides/combien-de-go-voyage/): 3, 10 ou 20 Go ? Estimez votre consommation par activité pour choisir le bon forfait eSIM, sans payer trop.
+- [Airalo, Holafly ou Saily : lequel choisir ?](https://www.co-sim.fr/guides/airalo-holafly-saily/): Airalo, Holafly et Saily comparés : prix pour une semaine dans six pays, illimité ou forfait en Go, partage de connexion et remboursement.
+- [eSIM qui ne fonctionne pas : 8 vérifications](https://www.co-sim.fr/guides/esim-ne-fonctionne-pas/): Pas de réseau, pas d’internet ou installation bloquée : huit vérifications dans l’ordre, sur iPhone et Android, pour réparer une eSIM.
+- [Téléphones compatibles eSIM : la liste utile](https://www.co-sim.fr/guides/telephones-compatibles-esim/): iPhone XR et suivants, Galaxy S20 et suivants, Pixel récents : comment savoir si votre téléphone accepte l’eSIM en dix secondes.
+- [eSIM et partage de connexion : les limites](https://www.co-sim.fr/guides/esim-partage-de-connexion/): Peut-on partager une eSIM de voyage avec un ordinateur ou un ami ? Ce que permettent Holafly et Saily, et les réglages sur iPhone et Android.
+- [eSIM, carte SIM ou pocket wifi : que choisir ?](https://www.co-sim.fr/guides/esim-ou-carte-sim/): eSIM, carte SIM achetée sur place ou pocket wifi au Japon : prix, démarches, numéro local, batterie. Lequel choisir selon votre voyage.
+- [Supprimer une eSIM sur iPhone ou Samsung](https://www.co-sim.fr/guides/supprimer-esim/): Désactiver ou supprimer une eSIM de voyage sur iPhone, Samsung et Android, sans effacer votre ligne française ni perdre un forfait actif.
+- [WhatsApp avec une eSIM : garder son numéro](https://www.co-sim.fr/guides/esim-whatsapp/): Avec une eSIM de voyage, WhatsApp garde votre numéro français. Le réglage à ne pas toucher, les SMS de la banque et les appels.
+- [Internet à l’étranger : votre forfait ou une eSIM ?](https://www.co-sim.fr/guides/esim-ou-itinerance/): Orange, Free, Bouygues, SFR : votre forfait couvre-t-il déjà votre destination ? Où regarder, et quand une eSIM revient moins cher.
+- [Questions fréquentes : eSIM par pays](https://www.co-sim.fr/faq/): Les réponses aux questions posées le plus souvent sur ce site : choix, règles à connaître, prix affichés et commandes chez les marchands.
